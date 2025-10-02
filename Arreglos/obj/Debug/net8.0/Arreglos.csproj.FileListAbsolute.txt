@@ -1,0 +1,14 @@
+C:\Users\afame\source\repos\Variables\Arreglos\bin\Debug\net8.0\Arreglos.exe
+C:\Users\afame\source\repos\Variables\Arreglos\bin\Debug\net8.0\Arreglos.deps.json
+C:\Users\afame\source\repos\Variables\Arreglos\bin\Debug\net8.0\Arreglos.runtimeconfig.json
+C:\Users\afame\source\repos\Variables\Arreglos\bin\Debug\net8.0\Arreglos.dll
+C:\Users\afame\source\repos\Variables\Arreglos\bin\Debug\net8.0\Arreglos.pdb
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.AssemblyInfoInputs.cache
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.AssemblyInfo.cs
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.csproj.CoreCompileInputs.cache
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.dll
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\refint\Arreglos.dll
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.pdb
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\Arreglos.genruntimeconfig.cache
+C:\Users\afame\source\repos\Variables\Arreglos\obj\Debug\net8.0\ref\Arreglos.dll

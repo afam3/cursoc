@@ -1,0 +1,14 @@
+C:\Users\afame\source\repos\Variables\Funciones\bin\Debug\net8.0\Funciones.exe
+C:\Users\afame\source\repos\Variables\Funciones\bin\Debug\net8.0\Funciones.deps.json
+C:\Users\afame\source\repos\Variables\Funciones\bin\Debug\net8.0\Funciones.runtimeconfig.json
+C:\Users\afame\source\repos\Variables\Funciones\bin\Debug\net8.0\Funciones.dll
+C:\Users\afame\source\repos\Variables\Funciones\bin\Debug\net8.0\Funciones.pdb
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.AssemblyInfoInputs.cache
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.AssemblyInfo.cs
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.csproj.CoreCompileInputs.cache
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.dll
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\refint\Funciones.dll
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.pdb
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\Funciones.genruntimeconfig.cache
+C:\Users\afame\source\repos\Variables\Funciones\obj\Debug\net8.0\ref\Funciones.dll

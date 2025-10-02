@@ -1,0 +1,14 @@
+C:\Users\afame\source\repos\Variables\Propiedad\bin\Debug\net8.0\Propiedad.exe
+C:\Users\afame\source\repos\Variables\Propiedad\bin\Debug\net8.0\Propiedad.deps.json
+C:\Users\afame\source\repos\Variables\Propiedad\bin\Debug\net8.0\Propiedad.runtimeconfig.json
+C:\Users\afame\source\repos\Variables\Propiedad\bin\Debug\net8.0\Propiedad.dll
+C:\Users\afame\source\repos\Variables\Propiedad\bin\Debug\net8.0\Propiedad.pdb
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.AssemblyInfoInputs.cache
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.AssemblyInfo.cs
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.csproj.CoreCompileInputs.cache
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.dll
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\refint\Propiedad.dll
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.pdb
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\Propiedad.genruntimeconfig.cache
+C:\Users\afame\source\repos\Variables\Propiedad\obj\Debug\net8.0\ref\Propiedad.dll

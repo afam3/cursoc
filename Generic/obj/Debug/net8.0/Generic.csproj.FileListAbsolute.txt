@@ -1,0 +1,14 @@
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.AssemblyInfoInputs.cache
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.AssemblyInfo.cs
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.csproj.CoreCompileInputs.cache
+C:\Users\afame\source\repos\Variables\Generic\bin\Debug\net8.0\Generic.exe
+C:\Users\afame\source\repos\Variables\Generic\bin\Debug\net8.0\Generic.deps.json
+C:\Users\afame\source\repos\Variables\Generic\bin\Debug\net8.0\Generic.runtimeconfig.json
+C:\Users\afame\source\repos\Variables\Generic\bin\Debug\net8.0\Generic.dll
+C:\Users\afame\source\repos\Variables\Generic\bin\Debug\net8.0\Generic.pdb
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.dll
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\refint\Generic.dll
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.pdb
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\Generic.genruntimeconfig.cache
+C:\Users\afame\source\repos\Variables\Generic\obj\Debug\net8.0\ref\Generic.dll

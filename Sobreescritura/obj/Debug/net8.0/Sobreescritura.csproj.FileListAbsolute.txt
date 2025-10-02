@@ -1,0 +1,14 @@
+C:\Users\afame\source\repos\Variables\Sobreescritura\bin\Debug\net8.0\Sobreescritura.exe
+C:\Users\afame\source\repos\Variables\Sobreescritura\bin\Debug\net8.0\Sobreescritura.deps.json
+C:\Users\afame\source\repos\Variables\Sobreescritura\bin\Debug\net8.0\Sobreescritura.runtimeconfig.json
+C:\Users\afame\source\repos\Variables\Sobreescritura\bin\Debug\net8.0\Sobreescritura.dll
+C:\Users\afame\source\repos\Variables\Sobreescritura\bin\Debug\net8.0\Sobreescritura.pdb
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.AssemblyInfoInputs.cache
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.AssemblyInfo.cs
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.csproj.CoreCompileInputs.cache
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.dll
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\refint\Sobreescritura.dll
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.pdb
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\Sobreescritura.genruntimeconfig.cache
+C:\Users\afame\source\repos\Variables\Sobreescritura\obj\Debug\net8.0\ref\Sobreescritura.dll

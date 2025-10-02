@@ -1,0 +1,14 @@
+C:\Users\afame\source\repos\Variables\TipoDeDatos\bin\Debug\net8.0\TipoDeDatos.exe
+C:\Users\afame\source\repos\Variables\TipoDeDatos\bin\Debug\net8.0\TipoDeDatos.deps.json
+C:\Users\afame\source\repos\Variables\TipoDeDatos\bin\Debug\net8.0\TipoDeDatos.runtimeconfig.json
+C:\Users\afame\source\repos\Variables\TipoDeDatos\bin\Debug\net8.0\TipoDeDatos.dll
+C:\Users\afame\source\repos\Variables\TipoDeDatos\bin\Debug\net8.0\TipoDeDatos.pdb
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.AssemblyInfoInputs.cache
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.AssemblyInfo.cs
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.csproj.CoreCompileInputs.cache
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.dll
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\refint\TipoDeDatos.dll
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.pdb
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\TipoDeDatos.genruntimeconfig.cache
+C:\Users\afame\source\repos\Variables\TipoDeDatos\obj\Debug\net8.0\ref\TipoDeDatos.dll
